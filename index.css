@@ -3148,4 +3148,25 @@ body.dark-theme .whatsapp-chat-body {
     .hero-logo-icon {
         font-size: 1.4rem;
     }
+    
+    /* Mobile Header Layout & Logo Adjustments */
+    :root {
+        --header-height: 70px;
+    }
+    
+    .logo-img {
+        height: 50px;
+    }
+    
+    .header-actions {
+        gap: 10px;
+    }
+    
+    /* Hide profile and wishlist in header actions on small mobile screens to prevent wrapping */
+    @media (max-width: 576px) {
+        #account-btn,
+        #wishlist-drawer-trigger {
+            display: none !important;
+        }
+    }
 }
